@@ -1,8 +1,8 @@
 # Vanilify-Musics
 Une application de musique tout en un faites en python simple d'utilisation et d'installation. Elle ne prends pas beaucoup de place ni beaucoup de mémoire pour fonctionner. 
-=====[ App Encoding ]=====
+```=====[ App Encoding ]=====```
 #coding:utf-8
-=====[ Python version ]=====
+```=====[ Python version ]=====```
 Langage utilisé : Python 3.12.1 ( de python 3.8 à 3.12.1 )
 
             =====[ RAPPEL IMPORTANT ]=====
@@ -19,12 +19,12 @@ Langage utilisé : Python 3.12.1 ( de python 3.8 à 3.12.1 )
 ⠀⠀⠀⠀⠀⠀⠈⠉⠒⠒⠻⠶⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⠀⠀⠀⠀⠡⢀⡵⠃⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠦⣀⠀⠀⠀⠀⠀⢀⣤⡟⠉⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠙⠛⠓⠒⠲⠿⢍⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-=====[ Dark Mode ]=====
+```=====[ Dark Mode ]=====```
 ![image](https://github.com/kasouto31/Vanilify-Musics/assets/57415227/bd0b2278-d7dd-40b2-8b61-8b9f19440f32)
-=====[ Light Mode ]=====
+```=====[ Light Mode ]=====```
 ![image](https://github.com/kasouto31/Vanilify-Musics/assets/57415227/4e9354aa-dab7-4fd6-8abf-610b52d99ff6)
-
-=====[ Requirements ]=====
+```
+```=====[ Requirements ]=====```
 In requirements.txt file
 
 
@@ -32,8 +32,9 @@ Il est important de noté que la bibliothèque VLC de python à besoin des fichi
 !!!ATTENTION!!! cela ne fonctionne QUE sur la version x64 ( la version 32 bits étant foireuse )
 Cependant vérifier à ce que celle-ci soit bien à jours ! Tant que la bibliothèque est bien à jours. 
 Tout ira bien.
-
-=====[ Comment utiliser ? ]=====
+```
+```=====[ Comment utiliser ? ]=====```
+```
 	=====[ Left Panel ]=====
 		Les boutons du panel gauche étant ==>
 		Clear All : Permet de nettoyer le texte des entrées
@@ -49,12 +50,13 @@ Tout ira bien.
 	  	Play : Jouer un son après l'avoir sélectionner
 	   	Resume : Reprendre un son mis en pause
 	    	Pause : Mettre un son en pause
+```
 
-=====[ Autres Infos ]=====
+```=====[ Autres Infos ]=====```
 Pour ce qui concerne les droits je part du principe que la bibliothèque existe depuis longtemps et 
 que si elle permet de le faire c'est que c'est autorisé du temps que ce n'est pas à des fin commercials.
 
-=====[ Service utilisés ]===== 
+```=====[ Service utilisés ]===== ```
     Sites : 
         color picker : https://imagecolorpicker.com/fr
         Gradient gen to img : https://tech-lagoon.com/imagechef/fr/gradation-canvas.html
