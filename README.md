@@ -49,7 +49,11 @@ Tout ira bien.
 	  	Play : Jouer un son après l'avoir sélectionner
 	   	Resume : Reprendre un son mis en pause
 	    	Pause : Mettre un son en pause
-     
+
+=====[ Autres Infos ]=====
+Pour ce qui concerne les droits je part du principe que la bibliothèque existe depuis longtemps et 
+que si elle permet de le faire c'est que c'est autorisé du temps que ce n'est pas à des fin commercials.
+
 =====[ Service utilisés ]===== 
     Sites : 
         color picker : https://imagecolorpicker.com/fr
