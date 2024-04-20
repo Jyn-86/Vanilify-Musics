@@ -34,9 +34,22 @@ Cependant vérifier à ce que celle-ci soit bien à jours ! Tant que la biblioth
 Tout ira bien.
 
 =====[ Comment utiliser ? ]=====
-Le bouton en haut à gauche orange vous permets d'afficher les autres boutons du menu
-Pour le reste ça viendra
-
+	=====[ Left Panel ]=====
+		Les boutons du panel gauche étant ==>
+		Clear All : Permet de nettoyer le texte des entrées
+		Show Musics : Afficher le contenu de la base de donnée
+		Select + case : Sélectionner un titre par ID 
+		Une entrée : Mettre l'ID pour la sélection
+		Download : Mettre un lien YouTube 
+		Delete : Effacer une musique par ID 
+		Change Light/Dark : Passer du mode Light à Dark (reload de la fenêtre mais ne stop pas l'écoute )
+	=====[ Right Panel ]=====
+		Slide Bar : Augmenter ou diminiuer le volume 
+	 	Stop : Arrêter la lecture en cours ( une fois la musique terminer veiller à bien appuyer sur STOP )
+	  	Play : Jouer un son après l'avoir sélectionner
+	   	Resume : Reprendre un son mis en pause
+	    	Pause : Mettre un son en pause
+     
 =====[ Service utilisés ]===== 
     Sites : 
         color picker : https://imagecolorpicker.com/fr
