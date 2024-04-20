@@ -25,6 +25,10 @@ Langage utilisé : Python 3.12.1 ( de python 3.8 à 3.12.1 )
 ⠀⠀⠀⠀⠀⠀⠀⠑⣄⠉⢦⡀⠀⠀⠈⠉⠁⠀⠀⣸⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⢿⣷⢚⡝⠁⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⢶⣷⠇⠀⠀⠀⠀⠀⣠⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⠷⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀
+=====[ Dark Mode ]=====
+![image](https://github.com/kasouto31/Vanilify-Musics/assets/57415227/bd0b2278-d7dd-40b2-8b61-8b9f19440f32)
+=====[ Light Mode ]=====
+![image](https://github.com/kasouto31/Vanilify-Musics/assets/57415227/4e9354aa-dab7-4fd6-8abf-610b52d99ff6)
 
 =====[ Requirements ]=====
 In requirements.txt file
