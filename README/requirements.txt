@@ -1,0 +1,7 @@
+tk==0.1.0
+customtkinter
+pydub==0.25.1
+pillow==10.2.0
+python-vlc==3.0.20123
+sqlparse==0.4.4
+pytube==15.0.0
