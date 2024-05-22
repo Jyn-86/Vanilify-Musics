@@ -239,7 +239,7 @@ class MyApp(ctk.CTk):
     def stopmusic(self):
         if self.statusPlayer:
             self.player.stop()  # Arrêter la lecture
-            #self.player.release()  # Libérer le lecteur média
+            #self.player.release()  # Libérer le lecteur média ( sauf que du coup ça kill l'instance VLC )
             self.statusPlayer = False
 
     def play_music(self):
